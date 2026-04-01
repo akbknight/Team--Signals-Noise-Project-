@@ -1,14 +1,472 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/Team--Signals-Noise-Project-/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>shape-your-solution-hub</title>
-    <script type="module" crossorigin src="/Team--Signals-Noise-Project-/assets/index-BomtDums.js"></script>
-    <link rel="stylesheet" crossorigin href="/Team--Signals-Noise-Project-/assets/index-vWUDz9R3.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shape Your Solution | Team Signals>Noise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/Team--Signals-Noise-Project-/assets/index-UCb92Akw.js"></script>
+  <link rel="stylesheet" crossorigin href="/Team--Signals-Noise-Project-/assets/index-cGh7gQkF.css">
+</head>
+<body>
+
+  <!-- STICKY NAVIGATION -->
+  <nav class="sticky-nav">
+    <div class="nav-container">
+      <a href="#overview" class="nav-logo">
+        <i data-lucide="layers" style="color: var(--accent-blue);"></i> 
+        Signals>Noise
+      </a>
+      <ul class="nav-links">
+        <li class="active"><a href="#overview">Overview</a></li>
+        <li><a href="#business-case">Business Case</a></li>
+        <li><a href="#financials">Financials</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#implementation">Implementation</a></li>
+        <li><a href="#change-mgmt">Change Mgmt</a></li>
+        <li><a href="#qa-prep">Q&amp;A Prep</a></li>
+        <li><a href="#research">Research</a></li>
+      </ul>
+      <button class="nav-toggle" id="mobile-toggle">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- 1. OVERVIEW / HERO -->
+    <section id="overview">
+      <div class="container reveal">
+        <h1 style="color: var(--text-primary);">A <a href="https://about.att.com/story/2025/4q-earnings-2024.html" target="_blank" class="premium-link data-number">$122.3B</a> company.<br>
+        A <a href="https://www.sec.gov/Archives/edgar/data/732717/000073271725000013/t-20241231.htm" target="_blank" class="premium-link data-number" style="color: #ef4444;">$18.8B</a> segment declining <a href="https://www.sec.gov/Archives/edgar/data/732717/000073271725000013/t-20241231.htm" target="_blank" class="premium-link data-number" style="color: #ef4444;">9.9%</a>.<br>
+        A platform to reverse the slide.</h1>
+        
+        <p style="font-size: 1.5rem; max-width: 800px; margin-bottom: 4rem;">
+          "Shape Your Solution" acts as a pre-RFP diagnostic tool enabling AT&amp;T Enterprise to advise clients on their infrastructure requirements before competitive procurement limits supplier influence.
+        </p>
+
+        <div class="grid grid-cols-2" style="align-items: start;">
+          <div class="card">
+            <h4 style="margin-bottom: 1rem; color: #fff;">Project Management Tracker</h4>
+            <div class="premium-table-container">
+              <table class="premium-table">
+                <thead>
+                  <tr>
+                    <th>Task (4 Workstreams)</th>
+                    <th style="text-align: center;">Prepared</th>
+                    <th style="text-align: center;">Reviewed</th>
+                    <th style="text-align: center;">Aligned</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <!-- Workstream A -->
+                  <tr><td colspan="4" style="color: var(--accent-blue); padding-top: 1.5rem; padding-bottom: 0.5rem; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase;">A: Strategy &amp; Positioning</td></tr>
+                  <tr><td>Competitive landscape</td><td style="text-align: center; color: var(--accent-blue);"><i data-lucide="check-circle-2" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>Capability gap assessment</td><td style="text-align: center; color: var(--accent-blue);"><i data-lucide="check-circle-2" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>JTBD &amp; value prop</td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>Go-to-market plan</td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  
+                  <!-- Workstream B -->
+                  <tr><td colspan="4" style="color: var(--accent-blue); padding-top: 1.5rem; padding-bottom: 0.5rem; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase;">B: Architecture &amp; Design</td></tr>
+                  <tr><td>Platform capability map</td><td style="text-align: center; color: var(--accent-blue);"><i data-lucide="check-circle-2" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>Data flow &amp; integration</td><td style="text-align: center; color: var(--accent-blue);"><i data-lucide="check-circle-2" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>AI/ML use cases</td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>Security framework</td><td style="text-align: center; color: var(--accent-blue);"><i data-lucide="check-circle-2" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+
+                  <!-- Workstream C -->
+                  <tr><td colspan="4" style="color: var(--accent-blue); padding-top: 1.5rem; padding-bottom: 0.5rem; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase;">C: Customer Experience</td></tr>
+                  <tr><td>Customer journey</td><td style="text-align: center; color: var(--accent-blue);"><i data-lucide="check-circle-2" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>Persona profiles</td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>Phased rollout</td><td style="text-align: center; color: var(--accent-blue);"><i data-lucide="check-circle-2" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>Sales enablement</td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+
+                  <!-- Workstream D -->
+                  <tr><td colspan="4" style="color: var(--accent-blue); padding-top: 1.5rem; padding-bottom: 0.5rem; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase;">D: Presentation (Lead: Rob)</td></tr>
+                  <tr><td>Outline &amp; storyboard</td><td style="text-align: center; color: var(--accent-blue);"><i data-lucide="check-circle-2" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>Draft presentation</td><td style="text-align: center; color: var(--accent-blue);"><i data-lucide="check-circle-2" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>Written report</td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                  <tr><td>Professor review</td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td><td style="text-align: center; color: var(--border-subtle);"><i data-lucide="circle" width="18"></i></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Working Principles Card -->
+          <div class="card">
+            <h4 style="margin-bottom: 1.5rem; color: #fff; display: flex; align-items: center; gap: 0.5rem;">
+              <i data-lucide="shield" style="color: var(--accent-blue);"></i> Team Principles
+            </h4>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div style="display: flex; gap: 1rem;"><span style="color: var(--accent-blue); font-family: var(--font-mono);">01</span><p style="margin:0;">Focus strictly on architecture, business logic, and financial modeling.</p></div>
+              <div style="display: flex; gap: 1rem;"><span style="color: var(--accent-blue); font-family: var(--font-mono);">02</span><p style="margin:0;">Executive-level design. Every slide answers: <em>Why invest?</em></p></div>
+              <div style="display: flex; gap: 1rem;"><span style="color: var(--accent-blue); font-family: var(--font-mono);">03</span><p style="margin:0;">Air-tight legal posture. Explicitly map OCI provisions and data ownership.</p></div>
+              <div style="display: flex; gap: 1rem;"><span style="color: var(--accent-blue); font-family: var(--font-mono);">04</span><p style="margin:0;">Build off established AT&amp;T internal frameworks.</p></div>
+              <div style="display: flex; gap: 1rem;"><span style="color: var(--accent-blue); font-family: var(--font-mono);">05</span><p style="margin:0;">Maintain 30-minute cadence synchronization.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. BUSINESS CASE -->
+    <section id="business-case">
+      <div class="container reveal">
+        <h2>The Burning Platform</h2>
+        <div class="grid grid-cols-2">
+          <div>
+            <p>
+              AT&amp;T's Enterprise segment serves <a href="https://investors.att.com" target="_blank" class="premium-link">nearly 2.5 million business customers</a>. However, the core Business Wireline division generated <a href="https://www.sec.gov/Archives/edgar/data/732717/000073271725000013/t-20241231.htm" target="_blank" class="premium-link data-number" style="color: #ef4444;">$18.8B</a> in 2024, representing a structural <a href="https://www.sec.gov/Archives/edgar/data/732717/000073271725000013/t-20241231.htm" target="_blank" class="premium-link data-number">9.9% YoY decline</a> against the total <a href="https://about.att.com/story/2025/4q-earnings-2024.html" target="_blank" class="premium-link data-number">$122.3B</a> revenue. 
+            </p>
+            <p>
+              Competitors like T-Mobile (<a href="https://www.t-mobile.com/news/business/t-mobile-launches-intentcx-with-openai" target="_blank" class="premium-link">IntentCX + OpenAI</a>) and Verizon are utilizing Generation AI for internal operations. Yet, the <a href="https://www.cognitivemarketresearch.com/rfp-software-market-report" target="_blank" class="premium-link data-number">$2.6B</a> proposal management sector remains focused on post-RFP response generation rather than upstream diagnostic intervention.
+            </p>
+          </div>
+          
+          <div class="card glow-gold">
+            <h4 style="margin-bottom: 1rem; color: var(--accent-gold);">Feasibility &amp; Compliance Firewall</h4>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
+              <li><strong style="color: #fff;">Pre-Engagement Permitted:</strong> Market research logic established in <a class="premium-link" href="https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-10" target="_blank">FAR Part 10</a> encourages agencies to engage industry prior to procurement.</li>
+              <li><strong style="color: #fff;">Data Integrity:</strong> AT&amp;T can diagnose competitor infrastructure because the corporate enterprise client owns and authorizes their telemetry data.</li>
+              <li><strong style="color: #fff;">OCI Safeguards:</strong> Under <a class="premium-link" href="https://www.govinfo.gov/content/pkg/CFR-2009-title48-vol1/pdf/CFR-2009-title48-vol1-part9-subpart9-5.pdf" target="_blank">FAR 9.505-2(b)(1)(iii)</a>, "Advisory" engagement is legally isolated from RFP authorship. AT&amp;T shapes requirements, but is not the author, securing the multiple-contractor bidding exception.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FINANCIAL ANALYSIS -->
+    <section id="financials">
+      <div class="container reveal">
+        <h2>Financial Analysis</h2>
+        
+        <div class="grid grid-cols-2" style="margin-bottom: 2rem;">
+          <div class="card">
+            <h4 style="margin-bottom: 0.5rem; color: #fff;">Pilot Request (Frame A)</h4>
+            <p>12 Months &bull; 5 Clients</p>
+            <div style="font-size: 3rem; margin-bottom: 1rem; color: #fff;" class="data-number">$3.4M</div>
+            <p>Projected return yields <strong style="color: #fff;">60–250% ROI</strong> based on time reduction (<a href="https://www.technologyexecutivesclub.com/blog/case-study-ai-rfp-project-tim-walter-cio-edward-don-company" target="_blank" class="premium-link">Edward Don benchmark vs. 33% cycle compression</a>).</p>
+            <div style="height: 250px; position: relative;">
+              <canvas id="chart-cost"></canvas>
+            </div>
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.8rem;"><a href="https://riseuplabs.com/cost-of-implementing-ai-in-business/" target="_blank" class="premium-link">[Source: AI True Implementation Costs]</a></p>
+          </div>
+
+          <div class="card">
+            <h4 style="margin-bottom: 0.5rem; color: #fff;">Enterprise Scale (Frame B)</h4>
+            <p>Year 3 target 100+ clients</p>
+            <div style="font-size: 3rem; margin-bottom: 1rem; color: var(--accent-blue);" class="data-number">$190M+</div>
+            <p>Derivation aligned to average <a href="https://neurologik.io/articles/tpost/yooipnlh11-rfp-automation-roi-real-numbers-from-man" target="_blank" class="premium-link">39% win-rate augmentation</a> observed in heavy industry modeling.</p>
+            <div style="height: 250px; position: relative;">
+              <canvas id="chart-roi"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h4 style="margin-bottom: 1.5rem; color: #fff;">Pilot Volatility (<a href="https://www.responsive.io/blog/roi-strategic-response-management" target="_blank" class="premium-link">Modeling $8.5B Impact Pipeline</a>)</h4>
+          <div style="height: 200px; position: relative;">
+            <canvas id="chart-tornado"></canvas>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. TECHNOLOGY -->
+    <section id="technology">
+      <div class="container reveal">
+        <h2>Architecture Data Flow</h2>
+        <p>The system utilizes three isolated layers built on TRL 6-7 primitives, mitigating data-leak vulnerabilities.</p>
+        
+        <div class="card" style="padding: 3rem;">
+          <!-- Custom Architecture SVG -->
+          <svg viewBox="0 0 1000 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="dbGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#222226" />
+                <stop offset="100%" stop-color="#151518" />
+              </linearGradient>
+            </defs>
+            
+            <!-- Ingestion Layer -->
+            <rect x="50" y="50" width="250" height="300" rx="4" fill="url(#dbGrad)" stroke="#222226" stroke-width="2"/>
+            <text x="175" y="100" fill="#E8E8ED" font-family="Inter" font-size="20" font-weight="600" text-anchor="middle">Ingestion</text>
+            <text x="175" y="140" fill="#8A8F98" font-family="Inter" font-size="14" text-anchor="middle">Multi-Tenant</text>
+            <text x="175" y="170" fill="#009FDB" font-family="Inter" font-size="14" font-weight="500" text-anchor="middle">MuleSoft (ETL)</text>
+            <rect x="100" y="220" width="150" height="80" rx="4" fill="#0A0A0B" stroke="#222226"/>
+            <text x="175" y="255" fill="#5e636e" font-family="Inter" font-size="12" text-anchor="middle">Client Network Data</text>
+            <text x="175" y="275" fill="#5e636e" font-family="Inter" font-size="12" text-anchor="middle">Service Logs</text>
+
+            <!-- Arrows -->
+            <path d="M 300 200 L 380 200" stroke="#009FDB" stroke-width="2" stroke-dasharray="4" fill="none"/>
+            <polygon points="380,200 370,195 370,205" fill="#009FDB"/>
+
+            <!-- Translation Node -->
+            <rect x="400" y="50" width="250" height="300" rx="4" fill="url(#dbGrad)" stroke="#009FDB" stroke-width="1"/>
+            <text x="525" y="100" fill="#E8E8ED" font-family="Inter" font-size="20" font-weight="600" text-anchor="middle">Translation</text>
+            <text x="525" y="140" fill="#8A8F98" font-family="Inter" font-size="14" text-anchor="middle">GenAI Layer</text>
+            <text x="525" y="170" fill="#009FDB" font-family="Inter" font-size="14" font-weight="500" text-anchor="middle">Azure OpenAI (GPT-4)</text>
+            <rect x="450" y="220" width="150" height="80" rx="4" fill="#0A0A0B" stroke="#222226"/>
+            <text x="525" y="255" fill="#5e636e" font-family="Inter" font-size="12" text-anchor="middle">Natural Language Parsing</text>
+            <text x="525" y="275" fill="#5e636e" font-family="Inter" font-size="12" text-anchor="middle">Hardware Mapping</text>
+
+            <!-- Arrows -->
+            <path d="M 650 200 L 730 200" stroke="#009FDB" stroke-width="2" stroke-dasharray="4" fill="none"/>
+            <polygon points="730,200 720,195 720,205" fill="#009FDB"/>
+
+            <!-- Output Interface -->
+            <rect x="750" y="50" width="200" height="300" rx="4" fill="url(#dbGrad)" stroke="#222226" stroke-width="2"/>
+            <text x="850" y="100" fill="#E8E8ED" font-family="Inter" font-size="20" font-weight="600" text-anchor="middle">Interface</text>
+            <text x="850" y="140" fill="#8A8F98" font-family="Inter" font-size="14" text-anchor="middle">Advisory Core</text>
+            <text x="850" y="170" fill="#009FDB" font-family="Inter" font-size="14" font-weight="500" text-anchor="middle">Responsive/Snowflake</text>
+            <rect x="780" y="220" width="140" height="80" rx="4" fill="#0A0A0B" stroke="#222226"/>
+            <text x="850" y="255" fill="#5e636e" font-family="Inter" font-size="12" text-anchor="middle">Future State RFP</text>
+            <text x="850" y="275" fill="#5e636e" font-family="Inter" font-size="12" text-anchor="middle">Requirements Build</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECURITY -->
+    <section id="security">
+      <div class="container reveal">
+        <h2>Security &amp; Legal Staging</h2>
+        <div class="grid grid-cols-2">
+          <div>
+            <p>Compliance is tracked against <a href="https://www.acquisition.gov/far/subpart-9.5" target="_blank" class="premium-link">FAR Subpart 9.5</a> to ensure AT&amp;T retains legal eligibility to bid on subsequent contracts generated by platform diagnostics.</p>
+            <table class="premium-table" style="margin-top: 2rem;">
+              <tbody>
+                <tr>
+                  <td style="color: #fff;"><i data-lucide="lock" width="18" style="vertical-align: middle; margin-right: 0.5rem; color: var(--accent-gold);"></i> <strong>Network Encryption</strong></td>
+                  <td>TLS 1.3 in transit, AES-256 at rest</td>
+                </tr>
+                <tr>
+                  <td style="color: #fff;"><i data-lucide="lock" width="18" style="vertical-align: middle; margin-right: 0.5rem; color: var(--accent-gold);"></i> <strong>Certifications</strong></td>
+                  <td>SOC 2 Type II (Year 1) &bull; FedRAMP Moderate (Year 2)</td>
+                </tr>
+                <tr>
+                  <td style="color: #fff;"><i data-lucide="shield" width="18" style="vertical-align: middle; margin-right: 0.5rem; color: var(--accent-gold);"></i> <strong>Exclusions</strong></td>
+                  <td>Federal government excluded from pilot phase.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card" style="background-image: linear-gradient(to bottom right, #151518, #0A0A0B);">
+            <h4 style="margin-bottom: 1.5rem; color: #fff;">Organizational Conflict of Interest (OCI) Firewall</h4>
+            <p style="font-size: 0.95rem;">The Advisory Engagement Charter legally designates the application output as a pre-RFP diagnostic mechanism, not authorship. This conforms specifically to FAR stipulations allowing early industry consultation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. IMPLEMENTATION -->
+    <section id="implementation">
+      <div class="container reveal">
+        <h2>Implementation Timeline</h2>
+        
+        <div class="card" style="margin-bottom: 2rem;">
+          <h4 style="margin-bottom: 1.5rem; color: #fff;">12-Month Pilot Sprint</h4>
+          <!-- Custom SVG Timeline -->
+          <div style="overflow-x: auto;">
+            <svg viewBox="0 0 1000 150" width="100%" height="150" style="min-width: 800px;">
+              <!-- Background grid -->
+              <line x1="250" y1="0" x2="250" y2="150" stroke="#222226" stroke-dasharray="4"/>
+              <line x1="500" y1="0" x2="500" y2="150" stroke="#222226" stroke-dasharray="4"/>
+              <line x1="750" y1="0" x2="750" y2="150" stroke="#222226" stroke-dasharray="4"/>
+              
+              <!-- Quarter Labels -->
+              <text x="125" y="20" fill="#8A8F98" font-family="Inter" font-size="12" text-anchor="middle" font-weight="500">M1 - M3</text>
+              <text x="375" y="20" fill="#8A8F98" font-family="Inter" font-size="12" text-anchor="middle" font-weight="500">M4 - M6</text>
+              <text x="625" y="20" fill="#8A8F98" font-family="Inter" font-size="12" text-anchor="middle" font-weight="500">M7 - M9</text>
+              <text x="875" y="20" fill="#8A8F98" font-family="Inter" font-size="12" text-anchor="middle" font-weight="500">M10 - M12</text>
+
+              <!-- Phased Bars -->
+              <rect x="0" y="40" width="250" height="24" rx="4" fill="#1c1c20"/>
+              <rect x="0" y="40" width="200" height="24" rx="4" fill="#009FDB"/>
+              <text x="100" y="56" fill="#fff" font-family="Inter" font-size="11" text-anchor="middle">Platform Architecture</text>
+
+              <rect x="250" y="70" width="250" height="24" rx="4" fill="#1c1c20"/>
+              <rect x="250" y="70" width="200" height="24" rx="4" fill="#0077A3"/>
+              <text x="350" y="86" fill="#fff" font-family="Inter" font-size="11" text-anchor="middle">Internal User Testing</text>
+
+              <rect x="500" y="100" width="250" height="24" rx="4" fill="#1c1c20"/>
+              <rect x="500" y="100" width="200" height="24" rx="4" fill="#F5A623"/>
+              <text x="600" y="116" fill="#000" font-family="Inter" font-size="11" text-anchor="middle" font-weight="600">Soft Launch (2 Clients)</text>
+
+              <rect x="750" y="130" width="250" height="24" rx="4" fill="#1c1c20"/>
+              <rect x="750" y="130" width="250" height="24" rx="4" fill="#E8E8ED"/>
+              <text x="875" y="146" fill="#0A0A0B" font-family="Inter" font-size="11" text-anchor="middle" font-weight="600">Full Pilot (5 Clients)</text>
+            </svg>
+          </div>
+        </div>
+
+        <h4 style="margin-bottom: 1rem; margin-top: 2rem;">3-Tier Enterprise Commercialization</h4>
+        <div class="grid grid-cols-3">
+          <div class="card" style="border-top: 2px solid var(--border-subtle);">
+            <h4 style="color: #fff; margin-bottom: 0.5rem;">Tier 1: Self-Service</h4>
+            <p style="font-size: 0.9rem;">SaaS core logic. Diagnostics mapped for low-complexity clients.</p>
+          </div>
+          <div class="card" style="border-top: 2px solid var(--accent-blue);">
+            <h4 style="color: #fff; margin-bottom: 0.5rem;">Tier 2: Guided Support</h4>
+            <p style="font-size: 0.9rem;">Software hybrid with lightweight PM implementation routing for mid-market.</p>
+          </div>
+          <div class="card" style="border-top: 2px solid var(--accent-gold);">
+            <h4 style="color: #fff; margin-bottom: 0.5rem;">Tier 3: Advisory</h4>
+            <p style="font-size: 0.9rem;">Full personnel deployment executing against Fortune 500 topologies utilizing the engine.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CHANGE MANAGEMENT -->
+    <section id="change-mgmt">
+      <div class="container reveal">
+        <h2>Change Management Strategy</h2>
+        <div class="card">
+          <table class="premium-table">
+            <thead>
+              <tr>
+                <th>Rogers' Five Factor Matrix</th>
+                <th>Engineering Mitigation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Relative Advantage</strong></td>
+                <td>Demonstrable elimination of 150 hours of redundant spec drafting via automated output logic.</td>
+              </tr>
+              <tr>
+                <td><strong>Compatibility</strong></td>
+                <td>Native integration via MuleSoft into existing Salesforce CRM architecture.</td>
+              </tr>
+              <tr>
+                <td><strong>Complexity</strong></td>
+                <td>User interface decoupled from heavy data ingestion layer. Natural language queries via LLM translation layer.</td>
+              </tr>
+              <tr>
+                <td><strong>Trialability</strong></td>
+                <td>Month 7 soft-launch sandbox deployment isolated to 2 low-risk client datasets.</td>
+              </tr>
+              <tr>
+                <td><strong>Observability</strong></td>
+                <td>Analytics pipeline feeding exact win/loss telemetry directly to VP leadership dashboards.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. QA PREP -->
+    <section id="qa-prep">
+      <div class="container reveal">
+        <h2>Q&amp;A Executive Defense Strategy</h2>
+        <p>Mapped 27 interrogation vectors against 9 enterprise personas. Pre-loaded defense logic below for primary stakeholders.</p>
+
+        <div class="grid grid-cols-2 mt-4">
+          <div class="card">
+            <h4 style="color: #fff; display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="users" width="18"></i> CFO Check</h4>
+            <p style="margin-top: 1rem; font-size: 0.95rem; font-style: italic;">"Is this $3.4M a sunk operational cost?"</p>
+            <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-blue);">Defense: The majority of CAPEX ($1M) covers direct cloud compute and API limits. It yields immediate labor efficiency modeled at <a href="https://www.technologyexecutivesclub.com/blog/case-study-ai-rfp-project-tim-walter-cio-edward-don-company" target="_blank" class="premium-link">33% cycle time recovery</a> in Year 1.</p>
+          </div>
+          <div class="card">
+            <h4 style="color: #fff; display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="shield" width="18" style="color: #ef4444;"></i> CISO Check</h4>
+            <p style="margin-top: 1rem; font-size: 0.95rem; font-style: italic;">"Are we processing client network data externally?"</p>
+            <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-blue);">Defense: Data is processed inside the Azure Tenant via Azure OpenAI. No core AT&amp;T or client proprietary data is fed back into public foundational training models.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. RESEARCH -->
+    <section id="research">
+      <div class="container reveal">
+        <h2>Master Research Index</h2>
+        <p>The definitive link directory for all variables powering the platform logic.</p>
+        
+        <div class="premium-table-container">
+          <table class="premium-table">
+            <thead>
+              <tr>
+                <th>Data Source / Origin Document</th>
+                <th>Associated Logic</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="https://www.sec.gov/Archives/edgar/data/732717/000073271725000013/t-20241231.htm" target="_blank" class="premium-link" style="color: #fff;">AT&amp;T 2024 SEC 10-K</a></td>
+                <td>$18.8B Business Wireline, 9.9% Decline</td>
+              </tr>
+              <tr>
+                <td><a href="https://www.cognitivemarketresearch.com/rfp-software-market-report" target="_blank" class="premium-link" style="color: #fff;">Cognitive Market Research</a></td>
+                <td>$2.6B RFP Software Sector, 16.2% CAGR</td>
+              </tr>
+              <tr>
+                <td><a href="https://www.responsive.io/blog/roi-strategic-response-management" target="_blank" class="premium-link" style="color: #fff;">Responsive Microsoft Benchmark</a></td>
+                <td>$8.5B Impact Pipeline Model</td>
+              </tr>
+              <tr>
+                <td><a href="https://neurologik.io/articles/tpost/yooipnlh11-rfp-automation-roi-real-numbers-from-man" target="_blank" class="premium-link" style="color: #fff;">Neurologik Mfg Report</a></td>
+                <td>39% Win Rate Improvement Projection</td>
+              </tr>
+              <tr>
+                <td><a href="https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-10" target="_blank" class="premium-link" style="color: #fff;">FAR Part 10 Deviation Guide</a></td>
+                <td>Pre-RFP Industry Consultation Validation</td>
+              </tr>
+              <tr>
+                <td><a href="https://riseuplabs.com/cost-of-implementing-ai-in-business/" target="_blank" class="premium-link" style="color: #fff;">Riseup Labs AI Integration Report</a></td>
+                <td>Enterprise AI Development Cost Architecture</td>
+              </tr>
+              <tr>
+                <td><a href="https://www.t-mobile.com/news/business/t-mobile-launches-intentcx-with-openai" target="_blank" class="premium-link" style="color: #fff;">T-Mobile IntentCX Declaration</a></td>
+                <td>Competitor Landscape Justification ($100M+ OpenAI)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. PRESENTATION -->
+    <section id="presentation">
+      <div class="container reveal">
+        <h2>Presentation Architecture</h2>
+        <div class="grid grid-cols-4">
+          <div class="card" style="padding: 1.5rem;">
+            <p class="data-number" style="color: var(--accent-blue);">00:00 - 02:30</p>
+            <h4 style="color: #fff; margin: 0.5rem 0;">The Hook</h4>
+            <p style="font-size: 0.85rem;">Burn the platform. Establish the $18.8B decline and the competitor AI moves. Frame the requirement for upstream engagement.</p>
+          </div>
+          <div class="card" style="padding: 1.5rem;">
+            <p class="data-number" style="color: var(--accent-blue);">02:30 - 05:00</p>
+            <h4 style="color: #fff; margin: 0.5rem 0;">The Machine</h4>
+            <p style="font-size: 0.85rem;">Display the SVG 3-layer architecture. Explain ingestion, isolation, and output. Mitigate OCI/FAR conflict immediately.</p>
+          </div>
+          <div class="card" style="padding: 1.5rem;">
+            <p class="data-number" style="color: var(--accent-blue);">05:00 - 07:30</p>
+            <h4 style="color: #fff; margin: 0.5rem 0;">The Execution</h4>
+            <p style="font-size: 0.85rem;">Walk the 12-month pilot roadmap. Defend the $3.4M pilot cost logic vs standard operating expenditure.</p>
+          </div>
+          <div class="card" style="padding: 1.5rem;">
+            <p class="data-number" style="color: var(--accent-blue);">07:30 - 10:00</p>
+            <h4 style="color: #fff; margin: 0.5rem 0;">The Prize</h4>
+            <p style="font-size: 0.85rem;">Project the 3-Year Frame B ($190M+) scale capability. Close strictly on the ask to authorize the $3.4M pilot.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="border-top: 1px solid var(--border-subtle); padding: 2rem 0; margin-top: 4rem;">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; color: var(--text-muted); font-size: 0.8rem; font-family: var(--font-mono);">
+      <div>Signals&gt;Noise | April 2026</div>
+      <div>ITEC-617 | Kogod School of Business</div>
+    </div>
+  </footer>
+
+</body>
 </html>
